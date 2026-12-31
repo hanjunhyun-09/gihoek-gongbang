@@ -17,7 +17,7 @@
 
 - Windows 10 / 11
 - **AI 기능**: 다음 중 하나
-  - Claude 데스크톱 앱 설치 + 로그인 (Claude 구독으로 동작, 추천)
+  - Claude 구독 (추천): 앱의 **설정 → AI 연결**에서 **Claude Code 설치** → **로그인** → **저장**
   - Anthropic API 키
   - Ollama (내 컴퓨터에서 무료로 동작)
 - **GitHub 백업·커밋**: [Git](https://git-scm.com/download/win)
